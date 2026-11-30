@@ -1,0 +1,28 @@
+{
+  "seo_titre": "Eightball Society — Studios, école de musique & salle à Villenoy (Meaux)",
+  "seo_description": "Répétition, enregistrement, production, cours de musique et location de salle à Villenoy, près de Meaux. Association Eightball Society.",
+  "porte_ordi": "/assets/photos/porte-large.webp",
+  "porte_mobile": "/assets/photos/porte.webp",
+  "porte_alt": "Porte d’Eightball Studios avec l’inscription Studios d’enregistrement – Résidence",
+  "surtitre": "Association culturelle · Villenoy",
+  "surtitre_ordi": ", près de Meaux",
+  "titre": "Apprendre, créer, enregistrer et se produire au même endroit.",
+  "categories": [
+    {
+      "nom": "STUDIOS.",
+      "photo": "/assets/photos/studio-prod.webp"
+    },
+    {
+      "nom": "SCHOOL.",
+      "photo": "/assets/photos/school-guitares.webp"
+    },
+    {
+      "nom": "LA SALLE.",
+      "photo": "/assets/photos/salle-scene.webp"
+    }
+  ],
+  "infos_titre": "Un lieu,\ntrois façons\nde le faire vivre.",
+  "infos_horaires_label": "Studios",
+  "infos_reserver_texte": "Appel, SMS ou message sur [Instagram](https://www.instagram.com/eightball_society/).",
+  "infos_itineraire": "Ouvrir l’itinéraire"
+}

@@ -1,0 +1,133 @@
+{
+  "seo_titre": "Eightball School — Cours de guitare, basse, batterie, chant, MAO & DJ à Villenoy",
+  "seo_description": "Cours de guitare, basse et batterie à 90 €/mois, chant, MAO Ableton, DJ et atelier de groupe à Villenoy, près de Meaux.",
+  "mail_sujet": "Cours Eightball School",
+  "hero": {
+    "style": "tinted",
+    "surtitre": "L’école de musique · Villenoy",
+    "titre": "EIGHTBALL",
+    "titre_orange": "SCHOOL.",
+    "condense": true,
+    "chapo": "Apprendre. Jouer ensemble.",
+    "texte": "Guitare, basse, batterie, chant, MAO ou DJ : choisissez votre pratique. L’atelier de groupe vous apprend à jouer avec les autres.",
+    "capacite": false,
+    "bouton": "Les cours & tarifs",
+    "photo": {
+      "src": "/assets/photos/school-guitares.webp",
+      "alt": "Salle de cours de guitare et de chant, guitares au mur"
+    }
+  },
+  "sections": [
+    {
+      "ancre": "cours",
+      "menu": "",
+      "surtitre": "Cours à l’année",
+      "titre": "Guitare, basse, batterie.",
+      "intro": "Un cours par semaine, hors vacances scolaires, avec un engagement sur l’année.",
+      "photo": {
+        "src": "/assets/photos/school-batterie.webp",
+        "alt": "Salle de cours de batterie avec deux batteries"
+      },
+      "photo2": null,
+      "photo3": null,
+      "liste_avant_tarifs": false,
+      "tarifs": [
+        {
+          "nom": "Guitare",
+          "detail": "",
+          "prix": "90 €",
+          "unite": "/ mois"
+        },
+        {
+          "nom": "Basse",
+          "detail": "",
+          "prix": "90 €",
+          "unite": "/ mois"
+        },
+        {
+          "nom": "Batterie",
+          "detail": "",
+          "prix": "90 €",
+          "unite": "/ mois"
+        }
+      ],
+      "liste_titre": "",
+      "liste": [],
+      "liste_une_colonne": false,
+      "encadre": "",
+      "note": "",
+      "lien_texte": "",
+      "lien_url": ""
+    },
+    {
+      "ancre": "",
+      "menu": "",
+      "surtitre": "À l’heure ou au forfait",
+      "titre": "Chant, MAO, DJ.",
+      "intro": "Des cours à la carte pour la voix, la production sur ordinateur et le mix DJ.",
+      "photo": {
+        "src": "/assets/photos/school-salle.webp",
+        "alt": "Salle de cours avec enceintes de monitoring et amplis"
+      },
+      "photo2": null,
+      "photo3": null,
+      "liste_avant_tarifs": false,
+      "tarifs": [
+        {
+          "nom": "Chant",
+          "detail": "",
+          "prix": "Dès 16 €",
+          "unite": "/ heure"
+        },
+        {
+          "nom": "MAO · Ableton Live",
+          "detail": "",
+          "prix": "30 €",
+          "unite": "/ heure"
+        },
+        {
+          "nom": "DJ",
+          "detail": "Contactez-nous pour les modalités.",
+          "prix": "Forfait",
+          "unite": ""
+        }
+      ],
+      "liste_titre": "",
+      "liste": [],
+      "liste_une_colonne": false,
+      "encadre": "",
+      "note": "",
+      "lien_texte": "",
+      "lien_url": ""
+    },
+    {
+      "ancre": "",
+      "menu": "",
+      "surtitre": "Atelier de groupe",
+      "titre": "Apprendre à jouer ensemble.",
+      "intro": "Écouter les autres instruments, trouver sa place, monter des morceaux en groupe. Tous instruments.",
+      "photo": {
+        "src": "/assets/photos/repete.webp",
+        "alt": "Salle de répétition où l’on joue en groupe"
+      },
+      "photo2": null,
+      "photo3": null,
+      "liste_avant_tarifs": false,
+      "tarifs": [
+        {
+          "nom": "Atelier multi-instruments",
+          "detail": "Un samedi sur deux. Formule sur l’année.",
+          "prix": "56 €",
+          "unite": "/ mois"
+        }
+      ],
+      "liste_titre": "",
+      "liste": [],
+      "liste_une_colonne": false,
+      "encadre": "",
+      "note": "",
+      "lien_texte": "",
+      "lien_url": ""
+    }
+  ]
+}

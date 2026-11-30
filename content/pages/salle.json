@@ -1,0 +1,109 @@
+{
+  "seo_titre": "Location de salle à Villenoy (Meaux) — concerts, soirées, tournages | Eightball Society",
+  "seo_description": "Salle de 200 personnes à louer près de Meaux : scène, sono Yamaha, lumières LED, bar et mini-cuisine. Soirée privée dès 400 €.",
+  "mail_sujet": "Location de salle",
+  "hero": {
+    "style": "dark",
+    "surtitre": "Location de salle · Villenoy",
+    "titre": "La salle.",
+    "titre_orange": "Votre projet.",
+    "condense": false,
+    "chapo": "Concert, soirée privée, tournage ou workshop : une scène, un bar et de la place.",
+    "texte": "",
+    "capacite": true,
+    "bouton": "Formats & tarifs",
+    "photo": {
+      "src": "/assets/photos/salle-scene.webp",
+      "alt": "La salle vue depuis la scène, avec le bar au fond"
+    }
+  },
+  "sections": [
+    {
+      "ancre": "tarifs",
+      "menu": "",
+      "surtitre": "Location",
+      "titre": "Formats & tarifs.",
+      "intro": "",
+      "photo": {
+        "src": "/assets/photos/salle-scene-face.webp",
+        "alt": "La scène de face, rideaux en fond"
+      },
+      "photo2": {
+        "src": "/assets/photos/salle-bar.webp",
+        "alt": "Le bar en bois avec ses tabourets"
+      },
+      "photo3": {
+        "src": "/assets/photos/salle-regie.webp",
+        "alt": "La scène vue depuis la régie son"
+      },
+      "liste_avant_tarifs": false,
+      "tarifs": [
+        {
+          "nom": "Événement public · soirée",
+          "detail": "Concert, soirée ouverte au public.",
+          "prix": "800 €",
+          "unite": ""
+        },
+        {
+          "nom": "Événement privé · soirée",
+          "detail": "Anniversaire, réception…",
+          "prix": "400 €",
+          "unite": ""
+        },
+        {
+          "nom": "Demi-journée · 5 heures",
+          "detail": "Tournage, workshop ou autre format.",
+          "prix": "300 €",
+          "unite": ""
+        },
+        {
+          "nom": "Journée · 10 heures",
+          "detail": "",
+          "prix": "500 €",
+          "unite": ""
+        }
+      ],
+      "liste_titre": "Compris dans la location",
+      "liste": [
+        "Sono : 2 enceintes actives Yamaha DXR12 et une console de mixage",
+        "Possibilité de brancher un téléphone pour les petites configurations",
+        "Éclairage : pars LED, en mode son ou pilotés en DMX (console DMX non fournie)",
+        "Le bar et la mini-cuisine"
+      ],
+      "liste_une_colonne": false,
+      "encadre": "Besoin d’un technicien ou de matériel en plus ? C’est possible en option payante : demandez-nous.",
+      "note": "",
+      "lien_texte": "",
+      "lien_url": ""
+    },
+    {
+      "ancre": "",
+      "menu": "",
+      "surtitre": "Résidence technique",
+      "titre": "Préparer votre spectacle sur scène.",
+      "intro": "La salle principale et son matériel pour travailler la technique de votre projet avant les dates.",
+      "photo": {
+        "src": "/assets/photos/salle-scene-diag.webp",
+        "alt": "La scène sous lumières bleues"
+      },
+      "photo2": null,
+      "photo3": null,
+      "liste_avant_tarifs": false,
+      "tarifs": [
+        {
+          "nom": "Salle principale & matériel",
+          "detail": "Matériel inclus.",
+          "prix": "400 €",
+          "unite": "/ jour"
+        }
+      ],
+      "liste_titre": "",
+      "liste": [],
+      "liste_une_colonne": false,
+      "encadre": "",
+      "note": "Technicien ou matériel supplémentaire : en option, sur demande.",
+      "lien_texte": "Suivre la programmation sur Instagram",
+      "lien_url": "https://www.instagram.com/eightball_society/"
+    }
+  ]
+}

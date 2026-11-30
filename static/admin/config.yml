@@ -1,0 +1,213 @@
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    update: "Modification : {{slug}}"
+    uploadMedia: "Photo ajoutée : {{path}}"
+    deleteMedia: "Photo supprimée : {{path}}"
+
+locale: fr
+site_url: https://eightballsociety.fr
+display_url: https://eightballsociety.fr
+logo_url: /assets/apple-touch-icon.png
+
+media_folder: static/assets/photos
+public_folder: /assets/photos
+
+editor:
+  preview: false
+
+# ---------------------------------------------------------------- blocs réutilisés
+_photo: &photo
+  label: Photo
+  name: photo
+  widget: object
+  collapsed: false
+  fields:
+    - { label: Image, name: src, widget: image, choose_url: false }
+    - { label: "Description (pour Google et les malvoyants)", name: alt, widget: string, required: false }
+
+_photo_opt: &photo_opt
+  label: Photo
+  widget: object
+  required: false
+  collapsed: true
+  fields:
+    - { label: Image, name: src, widget: image, choose_url: false, required: false }
+    - { label: "Description (pour Google et les malvoyants)", name: alt, widget: string, required: false }
+
+_seo_titre: &seo_titre
+  label: "Titre dans Google (onglet du navigateur)"
+  name: seo_titre
+  widget: string
+_seo_desc: &seo_desc
+  label: "Description dans Google"
+  name: seo_description
+  widget: text
+  hint: "1 à 2 phrases, environ 150 caractères."
+
+_tarifs: &tarifs
+  label: Tarifs
+  name: tarifs
+  widget: list
+  required: false
+  summary: "{{fields.nom}} — {{fields.prix}} {{fields.unite}}"
+  fields:
+    - { label: Prestation, name: nom, widget: string }
+    - { label: "Précision (petite ligne sous le nom)", name: detail, widget: string, required: false }
+    - { label: Prix, name: prix, widget: string, hint: "Ex. : 15 €, Dès 16 €, Sur devis" }
+    - { label: Unité, name: unite, widget: string, required: false, hint: "Ex. : / heure, / mois. Laisser vide si aucune." }
+
+_hero: &hero
+  label: Haut de page
+  name: hero
+  widget: object
+  collapsed: false
+  fields:
+    - { label: Surtitre, name: surtitre, widget: string }
+    - { label: "Grand titre", name: titre, widget: text, hint: "Un retour à la ligne = un retour à la ligne sur le site." }
+    - { label: "Fin du titre en orange", name: titre_orange, widget: string, required: false }
+    - { label: "Texte d'accroche", name: chapo, widget: text, required: false }
+    - { label: "Texte complémentaire", name: texte, widget: text, required: false }
+    - { label: "Texte du bouton", name: bouton, widget: string, hint: "Le bouton descend vers la première section de la page." }
+    - *photo
+    - { label: Fond, name: style, widget: hidden }
+    - { label: Condensé, name: condense, widget: hidden }
+    - { label: Capacité, name: capacite, widget: hidden }
+
+_sections: &sections
+  label: Sections
+  name: sections
+  widget: list
+  label_singular: section
+  summary: "{{fields.surtitre}} — {{fields.titre}}"
+  hint: "Glisse les sections pour changer leur ordre. Les photos passent automatiquement à gauche / à droite."
+  fields:
+    - { label: Surtitre, name: surtitre, widget: string, required: false }
+    - { label: Titre, name: titre, widget: string }
+    - { label: Introduction, name: intro, widget: text, required: false }
+    - *photo
+    - { <<: *photo_opt, label: "Petite photo 1 (facultatif)", name: photo2 }
+    - { <<: *photo_opt, label: "Petite photo 2 (facultatif)", name: photo3 }
+    - *tarifs
+    - { label: "Titre de la liste", name: liste_titre, widget: string, required: false, hint: "Ex. : Sur place, Compris dans la location" }
+    - label: Liste
+      name: liste
+      widget: list
+      required: false
+      field: { label: Élément, name: item, widget: string }
+    - { label: "Liste sur une seule colonne", name: liste_une_colonne, widget: boolean, required: false, default: false }
+    - { label: "Afficher la liste avant les tarifs", name: liste_avant_tarifs, widget: boolean, required: false, default: false }
+    - { label: "Encadré (texte mis en avant)", name: encadre, widget: text, required: false }
+    - { label: "Petite note en bas", name: note, widget: text, required: false }
+    - { label: "Lien en bas : texte", name: lien_texte, widget: string, required: false }
+    - { label: "Lien en bas : adresse", name: lien_url, widget: string, required: false }
+    - { label: "Ancre (identifiant technique, ne pas modifier)", name: ancre, widget: string, required: false }
+    - { label: "Nom dans le menu de la page", name: menu, widget: string, required: false }
+
+# ---------------------------------------------------------------- collections
+collections:
+  - name: reglages
+    label: "Coordonnées & horaires"
+    editor: { preview: false }
+    files:
+      - label: "Coordonnées & horaires"
+        name: site
+        file: content/site.json
+        fields:
+          - { label: Téléphone, name: telephone, widget: string, hint: "Format 06 12 34 56 78. Utilisé partout : boutons Appeler, SMS, bas de page." }
+          - { label: Email, name: email, widget: string }
+          - { label: "Lien Instagram", name: instagram, widget: string }
+          - { label: "Nom Instagram affiché", name: instagram_nom, widget: string }
+          - { label: Rue, name: adresse_rue, widget: string }
+          - { label: "Code postal", name: adresse_cp, widget: string }
+          - { label: Ville, name: adresse_ville, widget: string }
+          - { label: "Horaires des studios", name: horaires, widget: string }
+          - { label: "Précision sous les horaires", name: horaires_detail, widget: string }
+          - { label: "Capacité de la salle (personnes)", name: capacite_salle, widget: number, value_type: int }
+          - { label: "Bloc « On en parle ? » : titre", name: cta_titre, widget: string }
+          - { label: "Bloc « On en parle ? » : texte", name: cta_texte, widget: text }
+          - { label: "Bloc « On en parle ? » : lien email", name: cta_bouton_mail, widget: string }
+          - { label: "Description de l'asso pour Google", name: google_description, widget: text }
+
+  - name: pages
+    label: Pages
+    files:
+      - label: Accueil
+        name: accueil
+        file: content/pages/accueil.json
+        fields:
+          - { label: "Photo de la porte (ordinateur, format large)", name: porte_ordi, widget: image, choose_url: false }
+          - { label: "Photo de la porte (téléphone, format vertical)", name: porte_mobile, widget: image, choose_url: false }
+          - { label: "Description de la photo", name: porte_alt, widget: string }
+          - { label: Surtitre, name: surtitre, widget: string }
+          - { label: "Suite du surtitre (affichée seulement sur ordinateur)", name: surtitre_ordi, widget: string, required: false }
+          - { label: "Grand titre", name: titre, widget: text }
+          - label: "Les 3 photos (Studios, School, La salle)"
+            name: categories
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nom}}"
+            fields:
+              - { label: Nom, name: nom, widget: string }
+              - { label: Photo, name: photo, widget: image, choose_url: false }
+          - { label: "Infos pratiques : titre", name: infos_titre, widget: text }
+          - { label: "Infos pratiques : étiquette des horaires", name: infos_horaires_label, widget: string, hint: "Les horaires se modifient dans « Coordonnées & horaires »." }
+          - { label: "Infos pratiques : texte sous le numéro", name: infos_reserver_texte, widget: string, hint: "Pour un lien : [texte](adresse)" }
+          - { label: "Infos pratiques : lien itinéraire", name: infos_itineraire, widget: string }
+          - *seo_titre
+          - *seo_desc
+
+      - label: Studios
+        name: studios
+        file: content/pages/studios.json
+        fields: &section_page
+          - *hero
+          - *sections
+          - { label: "Sujet de l'email (bouton « Écrire un email »)", name: mail_sujet, widget: string }
+          - *seo_titre
+          - *seo_desc
+
+      - label: School
+        name: school
+        file: content/pages/school.json
+        fields: *section_page
+
+      - label: "La salle"
+        name: salle
+        file: content/pages/salle.json
+        fields: *section_page
+
+      - label: Contact
+        name: contact
+        file: content/pages/contact.json
+        fields:
+          - { label: Surtitre, name: surtitre, widget: string }
+          - { label: Titre, name: titre, widget: string }
+          - { label: Texte, name: texte, widget: text }
+          - { label: "Texte sous le téléphone", name: tel_texte, widget: string }
+          - { label: "Texte sous l'email", name: mail_texte, widget: string }
+          - { label: "Complément après l'adresse", name: adresse_complement, widget: string, required: false }
+          - { label: "Texte sous Instagram", name: insta_texte, widget: string }
+          - *seo_titre
+          - *seo_desc
+
+      - label: "Mentions légales"
+        name: mentions
+        file: content/pages/mentions-legales.json
+        fields:
+          - { label: Titre, name: titre, widget: string }
+          - { label: Texte, name: texte, widget: text, hint: "« ## » en début de ligne = intertitre. Ligne vide = nouveau paragraphe. Lien : [texte](adresse)" }
+          - *seo_titre
+          - *seo_desc
+
+      - label: Confidentialité
+        name: confidentialite
+        file: content/pages/confidentialite.json
+        fields:
+          - { label: Titre, name: titre, widget: string }
+          - { label: Texte, name: texte, widget: text, hint: "« ## » en début de ligne = intertitre. Ligne vide = nouveau paragraphe. Lien : [texte](adresse)" }
+          - *seo_titre
+          - *seo_desc
