@@ -352,3 +352,28 @@ a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
  .practical>div .eyebrow{margin:0;grid-row:span 2}
  .practical .big{font-size:1.05rem}
 }
+
+/* =========================================================
+   Mobile v3 : plus de barre fixe en bas, accueil plein écran
+   ========================================================= */
+@media(max-width:760px){
+ .mbar{display:none!important}
+ body{padding-bottom:env(safe-area-inset-bottom)}
+ .cta{display:flex}
+ .cta .actions{display:flex;flex-direction:column;align-items:stretch;gap:14px;width:100%}
+ .cta .actions .button{justify-content:center;text-align:center}
+ .cta .actions .linkline{align-self:flex-start}
+
+ /* Accueil : l'en-tête se pose sur la photo, puis redevient clair au défilement */
+ html.js.home .site-header{position:fixed;left:0;right:0;top:0;background:transparent;border-bottom-color:transparent;color:#f1efe8;transition:background-color .25s,border-color .25s,color .25s}
+ html.js.home .site-header .menu-toggle{border-color:rgba(241,239,232,.75);color:inherit}
+ html.js.home.solid .site-header,html.js.home.menu-open .site-header{background:var(--paper);border-bottom-color:var(--line);color:var(--ink)}
+ html.js.home.solid .site-header .menu-toggle,html.js.home.menu-open .site-header .menu-toggle{border-color:var(--ink)}
+ html.js.home .home-opening{min-height:100svh}
+ html.js.home .home-hero .wrap{padding-top:calc(var(--hh,61px) + 22px);padding-bottom:24px}
+ html.js.home .home-hero::after{background:linear-gradient(180deg,rgba(3,9,14,.82) 0,rgba(3,9,14,.45) 38%,rgba(3,9,14,0) 62%)}
+ .home-opening{--cat-h:calc(34vw * 1.5)}
+ .home-hero .eyebrow{font-size:.78rem}
+ .home-hero h1{font-size:clamp(2rem,8.6vw,2.7rem);line-height:1.04}
+ .cat-name{font-size:clamp(1.45rem,7vw,1.9rem);bottom:12px}
+}

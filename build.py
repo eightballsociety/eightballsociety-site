@@ -162,6 +162,7 @@ t.addEventListener('click',()=>set(t.getAttribute('aria-expanded')!=='true'));
 n.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
 addEventListener('resize',()=>{if(innerWidth>760)set(false)});
+const ho=document.querySelector('.home-opening');if(ho){r.classList.add('home');const hh=ho.querySelector('.home-hero');const s=()=>r.classList.toggle('solid',scrollY>hh.offsetHeight-h.offsetHeight-8);s();addEventListener('scroll',s,{passive:true});addEventListener('resize',s)}
 const j=document.querySelector('.jump');if(j&&'IntersectionObserver' in window){const L=[...j.querySelectorAll('a')];const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;L.forEach(a=>{const on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);if(on&&getComputedStyle(j).position==='sticky')j.scrollTo({left:a.offsetLeft-j.offsetLeft-16,behavior:'smooth'})})})},{rootMargin:'-45% 0px -50% 0px'});L.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));t&&io.observe(t)})}}</script>'''
 
 # Renvoie vers /admin les liens d'invitation et de mot de passe envoyés par email
@@ -184,7 +185,6 @@ def page(fname, title, desc, active, body, extra_head=''):
 {body}
 </main>
 {FOOTER}
-{MBAR}
 {SCRIPT}
 </body></html>
 '''
