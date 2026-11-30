@@ -1,33 +1,21 @@
 {
-  "seo_titre": "Studios — Résidences, enregistrement & répétition à Villenoy | Eightball Society",
-  "seo_description": "Studios de résidence à l’année, enregistrement et mix, salle de répétition dès 12 €/h et préparation live à Villenoy, près de Meaux.",
-  "mail_sujet": "Studios",
   "hero": {
-    "style": "dark",
     "surtitre": "Eightball Studios · Villenoy",
-    "titre": "Répéter.\nCréer.",
-    "titre_orange": "Jouer.",
-    "condense": false,
-    "chapo": "Trois studios de résidence, une salle de répétition et un studio d’enregistrement, ouverts de 14 h à 3 h du matin.",
-    "texte": "",
     "capacite": false,
     "bouton": "Voir les studios & tarifs",
+    "style": "dark",
     "photo": {
       "src": "/assets/photos/studio-prod.webp",
       "alt": "Poste de production : écrans, ordinateur et claviers"
-    }
+    },
+    "titre": "Répéter.\nCréer.",
+    "texte": "",
+    "chapo": "Trois studios de résidence, une salle de répétition et un studio d’enregistrement, ouverts de 11 h à 3 h du matin.",
+    "titre_orange": "Jouer.",
+    "condense": false
   },
   "sections": [
     {
-      "ancre": "residences",
-      "menu": "Studios de résidence",
-      "surtitre": "Studios de résidence",
-      "titre": "Un studio à vous, toute l’année.",
-      "intro": "Trois studios de résidence partagés, loués au mois à des groupes ou artistes solo, pour travailler dans votre propre espace.",
-      "photo": {
-        "src": "/assets/photos/residence-3.webp",
-        "alt": "Studio de résidence n°3 : batteries, enceintes et grand tapis"
-      },
       "photo2": {
         "src": "/assets/photos/residence-1.webp",
         "alt": "Studio de résidence n°1"
@@ -36,7 +24,12 @@
         "src": "/assets/photos/residence-3b.webp",
         "alt": "Autre angle du studio de résidence n°3"
       },
-      "liste_avant_tarifs": false,
+      "surtitre": "Studios de résidence",
+      "liste": [],
+      "ancre": "residences",
+      "liste_une_colonne": false,
+      "intro": "Trois studios de résidence partagés, loués au mois à des groupes ou artistes solo, pour travailler dans votre propre espace.",
+      "encadre": "",
       "tarifs": [
         {
           "nom": "Studio de résidence partagé",
@@ -45,24 +38,19 @@
           "unite": "/ mois"
         }
       ],
-      "liste_titre": "",
-      "liste": [],
-      "liste_une_colonne": false,
-      "encadre": "",
+      "photo": {
+        "src": "/assets/photos/residence-3.webp",
+        "alt": "Studio de résidence n°3 : batteries, enceintes et grand tapis"
+      },
+      "titre": "Un studio à vous, toute l’année.",
       "note": "Disponibilités selon les studios libres : contactez-nous pour visiter.",
-      "lien_texte": "",
-      "lien_url": ""
+      "lien_url": "",
+      "liste_avant_tarifs": false,
+      "liste_titre": "",
+      "menu": "Studios de résidence",
+      "lien_texte": ""
     },
     {
-      "ancre": "repetition",
-      "menu": "Répétition à l’heure",
-      "surtitre": "Répétition à l’heure",
-      "titre": "Une salle équipée, prête à jouer.",
-      "intro": "Venez avec vos instruments, tout le reste est sur place.",
-      "photo": {
-        "src": "/assets/photos/repete.webp",
-        "alt": "Salle de répétition : batterie, amplis basse et guitare, enceintes"
-      },
       "photo2": {
         "src": "/assets/photos/repete-ampli.webp",
         "alt": "Ampli guitare et pupitres"
@@ -71,7 +59,20 @@
         "src": "/assets/photos/repete-batterie.webp",
         "alt": "Batterie de la salle de répétition"
       },
-      "liste_avant_tarifs": false,
+      "surtitre": "Répétition à l’heure",
+      "liste": [
+        "Console de mixage avec effets",
+        "Enceintes de façade",
+        "Batterie complète avec cymbales",
+        "Amplis basse",
+        "Amplis guitare",
+        "Micros, pieds de micro et câbles",
+        "Pupitres"
+      ],
+      "ancre": "repetition",
+      "liste_une_colonne": false,
+      "intro": "Venez avec vos instruments, tout le reste est sur place.",
+      "encadre": "",
       "tarifs": [
         {
           "nom": "Salle de répétition",
@@ -86,32 +87,19 @@
           "unite": "/ heure / groupe"
         }
       ],
-      "liste_titre": "Sur place",
-      "liste": [
-        "Console de mixage avec effets",
-        "Enceintes de façade",
-        "Batterie complète avec cymbales",
-        "Amplis basse",
-        "Amplis guitare",
-        "Micros, pieds de micro et câbles",
-        "Pupitres"
-      ],
-      "liste_une_colonne": false,
-      "encadre": "",
+      "photo": {
+        "src": "/assets/photos/repete.webp",
+        "alt": "Salle de répétition : batterie, amplis basse et guitare, enceintes"
+      },
+      "titre": "Une salle équipée, prête à jouer.",
       "note": "",
-      "lien_texte": "",
-      "lien_url": ""
+      "lien_url": "",
+      "liste_avant_tarifs": false,
+      "liste_titre": "Sur place",
+      "menu": "Répétition à l’heure",
+      "lien_texte": ""
     },
     {
-      "ancre": "enregistrement",
-      "menu": "Enregistrement & production",
-      "surtitre": "Enregistrement & production",
-      "titre": "De la prise de son au morceau fini.",
-      "intro": "Enregistrement, composition, mix et mastering, avec Reflex et/ou Peka derrière la console.",
-      "photo": {
-        "src": "/assets/photos/studio-prod-large.webp",
-        "alt": "Vue d’ensemble du studio d’enregistrement"
-      },
       "photo2": {
         "src": "/assets/photos/studio-voix.webp",
         "alt": "Prise de voix au micro, casque sur les oreilles"
@@ -120,7 +108,12 @@
         "src": "/assets/photos/studio-poste.webp",
         "alt": "Travail au poste de production"
       },
-      "liste_avant_tarifs": false,
+      "surtitre": "Enregistrement & production",
+      "liste": [],
+      "ancre": "enregistrement",
+      "liste_une_colonne": false,
+      "intro": "Enregistrement, composition, mix et mastering, avec Reflex et/ou Peka derrière la console.",
+      "encadre": "",
       "tarifs": [
         {
           "nom": "Enregistrement voix",
@@ -153,27 +146,32 @@
           "unite": ""
         }
       ],
-      "liste_titre": "",
-      "liste": [],
-      "liste_une_colonne": false,
-      "encadre": "",
+      "photo": {
+        "src": "/assets/photos/studio-prod-large.webp",
+        "alt": "Vue d’ensemble du studio d’enregistrement"
+      },
+      "titre": "De la prise de son au morceau fini.",
       "note": "",
-      "lien_texte": "",
-      "lien_url": ""
+      "lien_url": "",
+      "liste_avant_tarifs": false,
+      "liste_titre": "",
+      "menu": "Enregistrement & production",
+      "lien_texte": ""
     },
     {
-      "ancre": "live",
-      "menu": "Préparation live",
-      "surtitre": "Préparation live",
-      "titre": "Votre set prêt pour la scène.",
-      "intro": "On prépare avec vous tout ce qui tourne derrière votre concert, du PBO (la bande son diffusée pendant le live) jusqu’à votre présence sur scène.",
-      "photo": {
-        "src": "/assets/photos/studio-micro.webp",
-        "alt": "Micro de studio avec filtre anti-pop"
-      },
       "photo2": null,
       "photo3": null,
-      "liste_avant_tarifs": true,
+      "surtitre": "Préparation live",
+      "liste": [
+        "Mix et master du PBO",
+        "Programmation du projet Ableton Live",
+        "Programmation Auto-Tune et instruments",
+        "Accompagnement et coaching scénique"
+      ],
+      "ancre": "live",
+      "liste_une_colonne": true,
+      "intro": "On prépare avec vous tout ce qui tourne derrière votre concert, du PBO (la bande son diffusée pendant le live) jusqu’à votre présence sur scène.",
+      "encadre": "",
       "tarifs": [
         {
           "nom": "Préparation live",
@@ -182,18 +180,20 @@
           "unite": ""
         }
       ],
-      "liste_titre": "",
-      "liste": [
-        "Mix et master du PBO",
-        "Programmation du projet Ableton Live",
-        "Programmation Auto-Tune et instruments",
-        "Accompagnement et coaching scénique"
-      ],
-      "liste_une_colonne": true,
-      "encadre": "",
+      "photo": {
+        "src": "/assets/photos/studio-micro.webp",
+        "alt": "Micro de studio avec filtre anti-pop"
+      },
+      "titre": "Votre set prêt pour la scène.",
       "note": "",
-      "lien_texte": "",
-      "lien_url": ""
+      "lien_url": "",
+      "liste_avant_tarifs": true,
+      "liste_titre": "",
+      "menu": "Préparation live",
+      "lien_texte": ""
     }
-  ]
+  ],
+  "mail_sujet": "Studios",
+  "seo_titre": "Studios — Résidences, enregistrement & répétition à Villenoy | Eightball Society",
+  "seo_description": "Studios de résidence à l’année, enregistrement et mix, salle de répétition dès 12 €/h et préparation live à Villenoy, près de Meaux."
 }
