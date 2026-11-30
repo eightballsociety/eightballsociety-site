@@ -6,11 +6,11 @@
   "adresse_rue": "13 rue Gambetta",
   "adresse_cp": "77124",
   "adresse_ville": "Villenoy",
-  "horaires": "De 14 h à 3 h du matin",
+  "horaires": "De 11 h à 3 h du matin",
   "horaires_detail": "Répétition et enregistrement, sur réservation.",
+  "capacite_salle": 200,
   "cta_titre": "On en parle ?",
   "cta_texte": "Un créneau, une question, un projet : par téléphone, SMS, email ou Instagram.",
   "cta_bouton_mail": "Écrire un email",
-  "google_description": "Studios de répétition et d’enregistrement, école de musique et salle d’événements à Villenoy, près de Meaux.",
-  "capacite_salle": 200
+  "google_description": "Studios de répétition et d’enregistrement, école de musique et salle d’événements à Villenoy, près de Meaux."
 }
