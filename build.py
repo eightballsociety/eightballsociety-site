@@ -326,7 +326,7 @@ page('contact.html', c['seo_titre'], c['seo_description'], 'contact.html', f'''
 <section class="contact-hero wrap"><span class="eyebrow">{inline(c['surtitre'])}</span><h1>{inline(c['titre'])}</h1>
 <p>{inline(c['texte'])}</p></section>
 <section class="contact-grid wrap">
- <div><span class="eyebrow">Téléphone & SMS</span><a class="big-link" href="{TEL_H}">{esc(TEL)}</a><p>{inline(c['tel_texte'])}</p></div>
+ <div><span class="eyebrow">Téléphone</span><a class="big-link" href="{TEL_H}">{esc(TEL)}</a><p>{inline(c['tel_texte'])}</p></div>
  <div><span class="eyebrow">Email</span><a class="big-link" href="mailto:{MAIL}">{esc(MAIL)}</a><p>{inline(c['mail_texte'])}</p></div>
  <div><span class="eyebrow">Adresse</span><h2>{esc(RUE)}<br>{esc(CP)} {esc(VILLE)}{inline(c.get('adresse_complement'))}</h2><a class="linkline" href="{MAPS}">Ouvrir l’itinéraire</a></div>
  <div><span class="eyebrow">Instagram</span><a class="big-link" href="{INSTA}">{esc(SITE['instagram_nom'])}</a><p>{inline(c['insta_texte'])}</p></div>
