@@ -2,103 +2,19 @@
   "hero": {
     "surtitre": "Eightball Studios · Villenoy",
     "capacite": false,
-    "bouton": "Voir les studios & tarifs",
+    "bouton": "Voir les prestations & tarifs",
     "style": "dark",
     "photo": {
       "src": "/assets/photos/studio-prod.webp",
       "alt": "Poste de production : écrans, ordinateur et claviers"
     },
-    "titre": "Répéter.\nCréer.",
+    "titre": "Enregistrer.\nProduire.",
     "texte": "",
-    "chapo": "Trois studios de résidence, une salle de répétition et un studio d’enregistrement, ouverts de 11 h à 3 h du matin.",
+    "chapo": "Enregistrement, mix, mastering et préparation live.",
     "titre_orange": "Jouer.",
     "condense": false
   },
   "sections": [
-    {
-      "photo2": {
-        "src": "/assets/photos/residence-1.webp",
-        "alt": "Studio de résidence n°1"
-      },
-      "photo3": {
-        "src": "/assets/photos/residence-3b.webp",
-        "alt": "Autre angle du studio de résidence n°3"
-      },
-      "surtitre": "Studios de résidence",
-      "liste": [],
-      "ancre": "residences",
-      "liste_une_colonne": false,
-      "intro": "Trois studios de résidence partagés, loués au mois à des groupes ou artistes solo, pour travailler dans votre propre espace.",
-      "encadre": "",
-      "tarifs": [
-        {
-          "nom": "Studio de résidence partagé",
-          "detail": "Groupe ou artiste solo. Engagement à l’année.",
-          "prix": "70 €",
-          "unite": "/ mois"
-        }
-      ],
-      "photo": {
-        "src": "/assets/photos/residence-3.webp",
-        "alt": "Studio de résidence n°3 : batteries, enceintes et grand tapis"
-      },
-      "titre": "Un studio à vous, toute l’année.",
-      "note": "Disponibilités selon les studios libres : contactez-nous pour visiter.",
-      "lien_url": "",
-      "liste_avant_tarifs": false,
-      "liste_titre": "",
-      "menu": "Studios de résidence",
-      "lien_texte": ""
-    },
-    {
-      "photo2": {
-        "src": "/assets/photos/repete-ampli.webp",
-        "alt": "Ampli guitare et pupitres"
-      },
-      "photo3": {
-        "src": "/assets/photos/repete-batterie.webp",
-        "alt": "Batterie de la salle de répétition"
-      },
-      "surtitre": "Répétition à l’heure",
-      "liste": [
-        "Console de mixage avec effets",
-        "Enceintes de façade",
-        "Batterie complète avec cymbales",
-        "Amplis basse",
-        "Amplis guitare",
-        "Micros, pieds de micro et câbles",
-        "Pupitres"
-      ],
-      "ancre": "repetition",
-      "liste_une_colonne": false,
-      "intro": "Venez avec vos instruments, tout le reste est sur place.",
-      "encadre": "",
-      "tarifs": [
-        {
-          "nom": "Salle de répétition",
-          "detail": "Matériel compris. De 14 h à 3 h, sur réservation.",
-          "prix": "15 €",
-          "unite": "/ heure / groupe"
-        },
-        {
-          "nom": "Avec l’adhésion annuelle",
-          "detail": "Adhésion de 150 € par groupe et par an.",
-          "prix": "12 €",
-          "unite": "/ heure / groupe"
-        }
-      ],
-      "photo": {
-        "src": "/assets/photos/repete.webp",
-        "alt": "Salle de répétition : batterie, amplis basse et guitare, enceintes"
-      },
-      "titre": "Une salle équipée, prête à jouer.",
-      "note": "",
-      "lien_url": "",
-      "liste_avant_tarifs": false,
-      "liste_titre": "Sur place",
-      "menu": "Répétition à l’heure",
-      "lien_texte": ""
-    },
     {
       "photo2": {
         "src": "/assets/photos/studio-voix.webp",
@@ -112,7 +28,7 @@
       "liste": [],
       "ancre": "enregistrement",
       "liste_une_colonne": false,
-      "intro": "Enregistrement, composition, mix et mastering, avec Reflex et/ou Peka derrière la console.",
+      "intro": "Enregistrement, composition, mix et mastering.",
       "encadre": "",
       "tarifs": [
         {
@@ -193,7 +109,7 @@
       "lien_texte": ""
     }
   ],
-  "mail_sujet": "Studios",
-  "seo_titre": "Studios — Résidences, enregistrement & répétition à Villenoy | Eightball Society",
-  "seo_description": "Studios de résidence à l’année, enregistrement et mix, salle de répétition dès 12 €/h et préparation live à Villenoy, près de Meaux."
+  "mail_sujet": "Studio",
+  "seo_titre": "Studio — Enregistrement, mix & préparation live à Villenoy | Eightball Society",
+  "seo_description": "Enregistrement voix et instruments dès 30 €/h, mix & mastering, composition et préparation live (PBO, Ableton, Auto-Tune) à Villenoy, près de Meaux."
 }

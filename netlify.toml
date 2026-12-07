@@ -1,6 +1,9 @@
 [build]
   command = "python3 build.py"
   publish = "dist"
+  # Pas de mise en ligne (donc pas de crédits) si le push ne change que de la doc (*.md, .gitignore).
+  # Netlify ignore le build quand cette commande répond « rien de changé » (code 0).
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)*.md' ':(exclude).gitignore'"
 
 [build.environment]
   PYTHON_VERSION = "3.12"

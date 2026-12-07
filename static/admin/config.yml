@@ -14,8 +14,9 @@ logo_url: /assets/apple-touch-icon.png
 media_folder: static/assets/photos
 public_folder: /assets/photos
 
-editor:
-  preview: false
+# Pour tester /admin sur le Mac sans se connecter ni rien publier : « npx decap-server » puis http://localhost:8000/admin/
+# (ignoré sur le vrai site)
+local_backend: true
 
 # ---------------------------------------------------------------- blocs réutilisés
 _photo: &photo
@@ -109,7 +110,6 @@ _sections: &sections
 collections:
   - name: reglages
     label: "Coordonnées & horaires"
-    editor: { preview: false }
     files:
       - label: "Coordonnées & horaires"
         name: site
@@ -128,6 +128,7 @@ collections:
           - { label: "Bloc « On en parle ? » : titre", name: cta_titre, widget: string }
           - { label: "Bloc « On en parle ? » : texte", name: cta_texte, widget: text }
           - { label: "Bloc « On en parle ? » : lien email", name: cta_bouton_mail, widget: string }
+          - { label: "Lien email sous les tarifs (vide = pas de lien)", name: mail_tarifs, widget: string, required: false, hint: "Ouvre un email dont le sujet reprend le nom de la section, ex. « Eightball — Répétition à l’heure »." }
           - { label: "Description de l'asso pour Google", name: google_description, widget: text }
 
   - name: pages
@@ -137,13 +138,12 @@ collections:
         name: accueil
         file: content/pages/accueil.json
         fields:
-          - { label: "Photo de la porte (ordinateur, format large)", name: porte_ordi, widget: image, choose_url: false }
-          - { label: "Photo de la porte (téléphone, format vertical)", name: porte_mobile, widget: image, choose_url: false }
+          - { label: "Photo de la porte (format large : sur téléphone, seule la moitié droite est visible)", name: porte_ordi, widget: image, choose_url: false }
           - { label: "Description de la photo", name: porte_alt, widget: string }
           - { label: Surtitre, name: surtitre, widget: string }
           - { label: "Suite du surtitre (affichée seulement sur ordinateur)", name: surtitre_ordi, widget: string, required: false }
           - { label: "Grand titre", name: titre, widget: text }
-          - label: "Les 3 photos (Studios, School, La salle)"
+          - label: "Les 4 photos (Studio, Répétition, School, La salle)"
             name: categories
             widget: list
             allow_add: false
@@ -160,7 +160,7 @@ collections:
           - *seo_titre
           - *seo_desc
 
-      - label: Studios
+      - label: Studio
         name: studios
         file: content/pages/studios.json
         fields: &section_page
@@ -169,6 +169,11 @@ collections:
           - { label: "Sujet de l'email (bouton « Écrire un email »)", name: mail_sujet, widget: string }
           - *seo_titre
           - *seo_desc
+
+      - label: Répétition
+        name: repetition
+        file: content/pages/repetition.json
+        fields: *section_page
 
       - label: School
         name: school

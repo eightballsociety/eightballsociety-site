@@ -1,0 +1,7 @@
+# Fichiers de brouillon à ne jamais envoyer sur GitHub
+# Site généré pour l’aperçu local (Netlify le regénère lui-même)
+dist/
+# Fichiers cachés créés par macOS
+.DS_Store
+# Photos déposées par Reflex pour que Claude les trie (jamais publiées telles quelles)
+photos-a-trier/
