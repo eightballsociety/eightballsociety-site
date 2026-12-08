@@ -256,7 +256,7 @@ def feature(s, i):
     if (s.get('note') or '').strip():
         parts.append(f'<p class="note">{inline(s["note"])}</p>')
     links = []
-    sujet = (s.get('surtitre') or s.get('titre') or '').strip()
+    sujet = (s.get('surtitre') or s.get('titre') or '').strip().rstrip('.')
     if s.get('tarifs') and (SITE.get('mail_tarifs') or '').strip() and sujet:
         corps = f'Bonjour,\n\nJe vous contacte à propos de : {sujet}.\n\n'
         links.append(f'<a class="linkline" href="mailto:{MAIL}?subject={quote("Eightball — " + sujet)}&amp;body={quote(corps)}">{inline(SITE["mail_tarifs"])}</a>')
@@ -278,6 +278,9 @@ def hero(h, first_anchor):
         out.append(f'<p class="lead">{inline(h["chapo"])}</p>')
     if (h.get('texte') or '').strip():
         out.append(f'<p>{inline(h["texte"])}</p>')
+    infos = [i for i in (h.get('infos') or []) if str(i).strip()]
+    if infos:  # infos clés, affichées une seule fois en haut de page (ex. adhésion, inscriptions)
+        out.append('<ul class="hero-infos">' + ''.join(f'<li>{inline(i)}</li>' for i in infos) + '</ul>')
     if h.get('capacite'):
         out.append(f'<p class="capacity">{int(SITE.get("capacite_salle") or 0)}<span>personnes</span></p>')
     if (h.get('bouton') or '').strip() and first_anchor:
@@ -306,7 +309,7 @@ def offer(t):
         spec = {'@type': 'UnitPriceSpecification', 'priceCurrency': 'EUR'}
         if len(nums) >= 2:
             spec['minPrice'], spec['maxPrice'] = nums[0], nums[1]
-        elif re.match(r'\s*d[èe]s\b', prix, re.I):
+        elif re.match(r'\s*(d[èe]s|[àa] partir de)\b', prix, re.I):
             spec['minPrice'] = nums[0]
         else:
             spec['price'] = nums[0]

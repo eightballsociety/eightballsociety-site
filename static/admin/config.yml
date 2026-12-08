@@ -70,6 +70,12 @@ _hero: &hero
     - { label: "Fin du titre en orange", name: titre_orange, widget: string, required: false }
     - { label: "Texte d'accroche", name: chapo, widget: text, required: false }
     - { label: "Texte complémentaire", name: texte, widget: text, required: false }
+    - label: "Infos clés (petite liste sous le texte, facultatif)"
+      name: infos
+      widget: list
+      required: false
+      hint: "Ex. : Adhésion annuelle obligatoire : 35 €. Une ligne par info."
+      field: { label: Info, name: info, widget: string }
     - { label: "Texte du bouton", name: bouton, widget: string, hint: "Le bouton descend vers la première section de la page." }
     - *photo
     - { label: Fond, name: style, widget: hidden }

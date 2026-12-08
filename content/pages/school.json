@@ -1,6 +1,6 @@
 {
-  "seo_titre": "Eightball School — Cours de guitare, basse, batterie, chant, MAO & DJ à Villenoy",
-  "seo_description": "Cours de guitare, basse et batterie à 90 €/mois, chant, MAO Ableton, DJ et atelier de groupe à Villenoy, près de Meaux.",
+  "seo_titre": "Eightball School — Cours de guitare, batterie, chant & DJ à Villenoy",
+  "seo_description": "Cours de guitare, basse, batterie et chant, DJ, production musicale sur Ableton Live et atelier de groupe à Villenoy, près de Meaux. Inscriptions toute l’année.",
   "mail_sujet": "Cours Eightball School",
   "hero": {
     "style": "tinted",
@@ -9,7 +9,7 @@
     "titre_orange": "SCHOOL.",
     "condense": true,
     "chapo": "Apprendre. Jouer ensemble.",
-    "texte": "Guitare, basse, batterie, chant, MAO ou DJ : choisissez votre pratique. L’atelier de groupe vous apprend à jouer avec les autres.",
+    "texte": "Guitare, basse, batterie, chant, DJ et production musicale : des cours pour tous les niveaux, et un atelier pour jouer en groupe.",
     "capacite": false,
     "bouton": "Les cours & tarifs",
     "photo": {
@@ -20,35 +20,29 @@
   "sections": [
     {
       "ancre": "cours",
-      "menu": "",
-      "surtitre": "Cours à l’année",
-      "titre": "Guitare, basse, batterie.",
-      "intro": "Un cours par semaine, hors vacances scolaires, avec un engagement sur l’année.",
+      "menu": "Guitare & basse",
+      "surtitre": "",
+      "titre": "Guitare & basse.",
+      "intro": "Des premiers accords à l’impro : guitare électrique (rock, blues, funk, metal, jazz) ou acoustique (accompagnement, rythmiques, arpèges), à votre niveau et sur les morceaux qui vous plaisent.",
       "photo": {
-        "src": "/assets/photos/school-batterie.webp",
-        "alt": "Salle de cours de batterie avec deux batteries"
+        "src": "/assets/photos/school-cours-guitare.webp",
+        "alt": "Cours de guitare : le professeur note un exercice, la guitare sur les genoux"
       },
       "photo2": null,
       "photo3": null,
       "liste_avant_tarifs": false,
       "tarifs": [
         {
-          "nom": "Guitare",
-          "detail": "",
+          "nom": "Forfait annuel",
+          "detail": "45 min par semaine, hors vacances scolaires",
           "prix": "90 €",
-          "unite": "/ mois"
+          "unite": "/ mois, sur 12 mois"
         },
         {
-          "nom": "Basse",
+          "nom": "À l’unité",
           "detail": "",
-          "prix": "90 €",
-          "unite": "/ mois"
-        },
-        {
-          "nom": "Batterie",
-          "detail": "",
-          "prix": "90 €",
-          "unite": "/ mois"
+          "prix": "40 €",
+          "unite": "/ heure"
         }
       ],
       "liste_titre": "",
@@ -60,36 +54,24 @@
       "lien_url": ""
     },
     {
-      "ancre": "",
-      "menu": "",
-      "surtitre": "À l’heure ou au forfait",
-      "titre": "Chant, MAO, DJ.",
-      "intro": "Des cours à la carte pour la voix, la production sur ordinateur et le mix DJ.",
+      "ancre": "batterie",
+      "menu": "Batterie",
+      "surtitre": "",
+      "titre": "Batterie.",
+      "intro": "Rythme, coordination et groove sur de vrais morceaux, dans tous les styles : rock, funk, jazz, pop. Percussions possibles.",
       "photo": {
-        "src": "/assets/photos/school-salle.webp",
-        "alt": "Salle de cours avec enceintes de monitoring et amplis"
+        "src": "/assets/photos/school-cours-batterie.webp",
+        "alt": "Cours de batterie : les mains du professeur et de l’élève sur la batterie"
       },
       "photo2": null,
       "photo3": null,
       "liste_avant_tarifs": false,
       "tarifs": [
         {
-          "nom": "Chant",
-          "detail": "",
-          "prix": "Dès 16 €",
-          "unite": "/ heure"
-        },
-        {
-          "nom": "MAO · Ableton Live",
+          "nom": "Cours d’1 h",
           "detail": "",
           "prix": "30 €",
-          "unite": "/ heure"
-        },
-        {
-          "nom": "DJ",
-          "detail": "Contactez-nous pour les modalités.",
-          "prix": "Forfait",
-          "unite": ""
+          "unite": "/ cours"
         }
       ],
       "liste_titre": "",
@@ -101,11 +83,85 @@
       "lien_url": ""
     },
     {
-      "ancre": "",
-      "menu": "",
-      "surtitre": "Atelier de groupe",
-      "titre": "Apprendre à jouer ensemble.",
-      "intro": "Écouter les autres instruments, trouver sa place, monter des morceaux en groupe. Tous instruments.",
+      "ancre": "chant",
+      "menu": "Chant",
+      "surtitre": "",
+      "titre": "Chant.",
+      "intro": "Respiration, placement de la voix, justesse et interprétation, sur les chansons que vous aimez, en français ou en anglais. Ou chant et guitare ensemble, pour apprendre à vous accompagner seul. Débutants bienvenus.",
+      "photo": {
+        "src": "/assets/photos/studio-micro.webp",
+        "alt": "Micro de chant avec filtre anti-pop"
+      },
+      "photo2": null,
+      "photo3": null,
+      "liste_avant_tarifs": false,
+      "tarifs": [
+        {
+          "nom": "Forfait annuel 30 min",
+          "detail": "Une fois par semaine",
+          "prix": "16 €",
+          "unite": "/ cours"
+        },
+        {
+          "nom": "Forfait annuel 1 h",
+          "detail": "Une fois par semaine, seul ou à plusieurs",
+          "prix": "Dès 24 €",
+          "unite": "/ cours"
+        },
+        {
+          "nom": "Sans engagement",
+          "detail": "30 min ou 1 h",
+          "prix": "Dès 22 €",
+          "unite": "/ cours"
+        }
+      ],
+      "liste_titre": "",
+      "liste": [],
+      "liste_une_colonne": false,
+      "encadre": "",
+      "note": "Cours en visio possibles sur demande.",
+      "lien_texte": "",
+      "lien_url": ""
+    },
+    {
+      "ancre": "dj-production",
+      "menu": "DJ & production",
+      "surtitre": "",
+      "titre": "DJ, production musicale & développement artistique.",
+      "intro": "",
+      "photo": {
+        "src": "/assets/photos/studio-prod-large.webp",
+        "alt": "Poste de production musicale : écrans, enceintes et claviers"
+      },
+      "photo2": null,
+      "photo3": null,
+      "liste_avant_tarifs": true,
+      "tarifs": [
+        {
+          "nom": "Cours à l’heure",
+          "detail": "",
+          "prix": "À partir de 50 €",
+          "unite": "/ heure"
+        }
+      ],
+      "liste_titre": "",
+      "liste": [
+        "DJ : platines, transitions, construction d’un set, préparation pour jouer en club ou en soirée.",
+        "Production musicale : Ableton Live, beats, structure d’un morceau, bases du mix et du mastering, jusqu’à un premier morceau finalisé.",
+        "Développement artistique : image, réseaux, bases du booking, organisation de son activité."
+      ],
+      "liste_une_colonne": true,
+      "encadre": "",
+      "note": "",
+      "lien_texte": "",
+      "lien_url": ""
+    },
+    {
+      "ancre": "atelier",
+      "menu": "Atelier",
+      "surtitre": "",
+      "titre": "Atelier de groupe.",
+      "intro": "Tous les 15 jours, tous instruments (guitare, basse, batterie, chant, piano), débutants comme confirmés. Le groupe choisit ses morceaux ensemble et monte un vrai répertoire toute l’année, avec deux concerts par an aux apéros-concerts du Eightball.",
       "photo": {
         "src": "/assets/photos/repete.webp",
         "alt": "Salle de répétition où l’on joue en groupe"
@@ -115,10 +171,10 @@
       "liste_avant_tarifs": false,
       "tarifs": [
         {
-          "nom": "Atelier multi-instruments",
-          "detail": "Un samedi sur deux. Formule sur l’année.",
+          "nom": "Formule à l’année",
+          "detail": "",
           "prix": "56 €",
-          "unite": "/ mois"
+          "unite": "/ mois, sur 12 mois"
         }
       ],
       "liste_titre": "",

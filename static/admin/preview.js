@@ -123,6 +123,8 @@
     var out = ['<span class="eyebrow">' + inline(h.surtitre) + '</span>', h.condense ? '<h1 class="condensed">' + t + '</h1>' : '<h1>' + t + '</h1>'];
     if (tr(h.chapo)) out.push('<p class="lead">' + inline(h.chapo) + '</p>');
     if (tr(h.texte)) out.push('<p>' + inline(h.texte) + '</p>');
+    var infos = (h.infos || []).filter(function (i) { return tr(i); });
+    if (infos.length) out.push('<ul class="hero-infos">' + infos.map(function (i) { return '<li>' + inline(i) + '</li>'; }).join('') + '</ul>');
     if (h.capacite) out.push('<p class="capacity">' + (parseInt(S().capacite_salle, 10) || 0) + '<span>personnes</span></p>');
     if (tr(h.bouton) && first) out.push('<div class="actions"><a class="' + (dark ? 'button' : 'button ink') + '" href="#">' + inline(h.bouton) + '</a></div>');
     return '<section class="page-hero ' + (dark ? 'dark' : 'tinted') + '"><div class="hero-text">' + out.join('') + '</div><figure>' + img(h.photo, A, true) + '</figure></section>';
