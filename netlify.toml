@@ -13,19 +13,3 @@
   for = "/admin/*"
   [headers.values]
     X-Robots-Tag = "noindex"
-
-# Cache navigateur : les visiteurs qui reviennent ne retéléchargent pas ce qui n'a pas changé.
-# Polices et feuille de style : leur adresse change dès que le fichier change (style.css?v=…), donc cache d'un an.
-[[headers]]
-  for = "/assets/fonts/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-[[headers]]
-  for = "/assets/style.css"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-# Photos du site : une photo remplacée depuis /admin prend un nouveau nom (img/u/…-empreinte), donc 30 jours sans risque.
-[[headers]]
-  for = "/assets/img/*"
-  [headers.values]
-    Cache-Control = "public, max-age=2592000"

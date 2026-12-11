@@ -182,8 +182,8 @@ const j=document.querySelector('.jump');if(j&&'IntersectionObserver' in window){
 # (seulement si le navigateur sait le faire et si « réduire les animations » n'est pas activé).
 HEAD_JS = "<script>{const c=document.documentElement.classList;c.add('js');if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('rv')}</script>"
 
-# Statistiques de fréquentation (GoatCounter : sans cookie, anonyme)
-STATS = '<script data-goatcounter="https://eightballsociety.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+# Statistiques de fréquentation (Umami : sans cookie, anonyme ; data-domains = ne compte que le vrai site)
+STATS = '<script defer src="https://cloud.umami.is/script.js" data-website-id="f4aaffee-75a5-4590-b569-6e462c0f8966" data-domains="eightballsociety.fr"></script>'
 
 # Renvoie vers /admin les liens d'invitation et de mot de passe envoyés par email
 IDENTITY = '''<script>if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash))location.replace('/admin/'+location.hash)</script>'''
