@@ -84,7 +84,7 @@
     if (!rows || !rows.length) return '';
     return '<div class="rates">' + rows.map(function (r) {
       var sub = tr(r.detail), unit = tr(r.unite);
-      return '<div class="rate-row"><div><h4>' + inline(r.nom) + '</h4>' + (sub ? '<p>' + inline(sub) + '</p>' : '') + '</div>' +
+      return '<div class="rate-row"><div><h3 class="rate-name">' + inline(r.nom) + '</h3>' + (sub ? '<p>' + inline(sub) + '</p>' : '') + '</div>' +
         '<p class="rate">' + inline(r.prix) + (unit ? '<small>' + inline(unit) + '</small>' : '') + '</p></div>';
     }).join('') + '</div>';
   }

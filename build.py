@@ -3,7 +3,7 @@
 Lancé automatiquement par Netlify à chaque publication depuis /admin.
 En local : python3 build.py  → le site est écrit dans dist/
 """
-import hashlib, html, json, os, re, shutil
+import base64, hashlib, html, json, os, re, shutil
 from urllib.parse import quote
 from PIL import Image, ImageOps
 try:  # photos iPhone (.heic)
@@ -115,16 +115,17 @@ def _variants(src, widths):
 # (encore plus de 2 pixels par point : aussi nette à l'œil, 2 à 3 fois plus légère).
 PHOTO = '(max-width:760px) 67vw, 50vw'
 
-def img(photo, sizes=PHOTO, eager=False, alt=None):
+def img(photo, sizes=PHOTO, eager=False, alt=None, high=True):
     if not photo or not photo.get('src'):
         return ''
     v = _variants(photo['src'], (800, 1400, 2400))
-    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    # eager : visible dès l'arrivée (pas de lazy) ; high : photo principale, à charger en premier
+    load = ('fetchpriority="high"' if high else '') if eager else 'loading="lazy"'
     a = photo.get('alt', '') if alt is None else alt
     srcset = ', '.join(f'{p} {w}w' for p, w, h in v)
     big = v[-1]
     return (f'<img src="{v[0][0]}" srcset="{srcset}" '
-            f'sizes="{sizes}" width="{big[1]}" height="{big[2]}" alt="{attr(a)}" {load} decoding="async">')
+            f'sizes="{sizes}" width="{big[1]}" height="{big[2]}" alt="{attr(a)}" {load + " " if load else ""}decoding="async">')
 
 def door(desktop, alt):
     # Une seule photo (la large) : la photo « mobile » en est exactement la moitié droite.
@@ -137,7 +138,11 @@ def door(desktop, alt):
 
 # ------------------------------------------------------------------ gabarit
 # Version de la feuille de style : le navigateur recharge le style dès qu'il change
-CSS_V = hashlib.sha1(open(os.path.join(SRC, 'assets/style.css'), 'rb').read()).hexdigest()[:8]
+# Le petit fond flou de la porte (1,5 ko) est intégré dans le CSS publié : il s'affiche tout de suite
+# au lieu d'être découvert tard par le navigateur (plus rapide sur téléphone).
+FOND = 'img/porte-fond.webp'
+FOND_DATA = open(os.path.join(IMG_SRC, os.path.basename(FOND)), 'rb').read()
+CSS_V = hashlib.sha1(open(os.path.join(SRC, 'assets/style.css'), 'rb').read() + FOND_DATA).hexdigest()[:8]
 
 def header(active):
     links = ''.join(f'<a href="{h}"{" aria-current=page" if h == active else ""}>{t}</a>' for h, t in NAV)
@@ -178,7 +183,7 @@ const j=document.querySelector('.jump');if(j&&'IntersectionObserver' in window){
 HEAD_JS = "<script>{const c=document.documentElement.classList;c.add('js');if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('rv')}</script>"
 
 # Statistiques de fréquentation (GoatCounter : sans cookie, anonyme)
-STATS = '<script data-goatcounter="https://eightballsociety.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+STATS = '<script data-goatcounter="https://eightballsociety.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
 
 # Renvoie vers /admin les liens d'invitation et de mot de passe envoyés par email
 IDENTITY = '''<script>if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash))location.replace('/admin/'+location.hash)</script>'''
@@ -216,7 +221,7 @@ def rates(rows):
     for r in rows:
         sub = (r.get('detail') or '').strip()
         unit = (r.get('unite') or '').strip()
-        out += (f'<div class="rate-row"><div><h4>{inline(r.get("nom"))}</h4>{f"<p>{inline(sub)}</p>" if sub else ""}</div>'
+        out += (f'<div class="rate-row"><div><h3 class="rate-name">{inline(r.get("nom"))}</h3>{f"<p>{inline(sub)}</p>" if sub else ""}</div>'
                 f'<p class="rate">{inline(r.get("prix"))}{f"<small>{inline(unit)}</small>" if unit else ""}</p></div>')
     return out + '</div>'
 
@@ -349,6 +354,10 @@ if os.path.exists(OUT):
     shutil.rmtree(OUT)
 shutil.copytree(SRC, OUT, ignore=shutil.ignore_patterns('.DS_Store'))
 shutil.copytree(IMG_SRC, os.path.join(OUT, 'assets/img'), ignore=shutil.ignore_patterns('precomputed.json', '.DS_Store'), dirs_exist_ok=True)
+_css = os.path.join(OUT, 'assets/style.css')
+_c = open(_css, encoding='utf-8').read()
+assert f'url({FOND})' in _c, 'fond de la porte introuvable dans style.css'
+open(_css, 'w', encoding='utf-8').write(_c.replace(f'url({FOND})', 'url(data:image/webp;base64,' + base64.b64encode(FOND_DATA).decode() + ')'))
 
 home = load('pages/accueil.json')
 OG_IMAGE = _variants(home['porte_ordi'], (1400, 2400))[0][0]
@@ -373,7 +382,7 @@ cats = home.get('categories') or []
 cat_html = ''
 for i, (href, default) in enumerate(CATS):
     c = cats[i] if i < len(cats) else {}
-    cat_html += f'\n <a class="cat" href="{href}">{img({"src": c.get("photo")}, "(max-width:760px) 50vw, 25vw", eager=True, alt="")}<span class="cat-name">{inline(c.get("nom") or default)}</span></a>'
+    cat_html += f'\n <a class="cat" href="{href}">{img({"src": c.get("photo")}, "(max-width:760px) 50vw, 25vw", eager=True, alt="", high=False)}<span class="cat-name">{inline(c.get("nom") or default)}</span></a>'
 suffix = f'<span class="d-only">{inline(home["surtitre_ordi"])}</span>' if (home.get('surtitre_ordi') or '').strip() else ''
 
 page('index.html', home['seo_titre'], home['seo_description'], 'index.html', f'''

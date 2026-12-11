@@ -11,6 +11,8 @@ body{margin:0}
 a{color:inherit;text-underline-offset:.25em}
 img{display:block;max-width:100%;height:auto}
 p{line-height:1.65;margin:0 0 1.1rem}
+/* Pas de mot tout seul en dernière ligne (navigateurs récents ; ignoré ailleurs sans dommage) */
+p,li{text-wrap:pretty}
 h1,h2,h3{line-height:1.04;letter-spacing:-.045em;margin:0;font-weight:600}
 h2{font-size:clamp(2.2rem,4vw,3.6rem)}
 ul{margin:0;padding:0;list-style:none}
@@ -105,7 +107,7 @@ ul{margin:0;padding:0;list-style:none}
 .rates{margin-top:24px}
 .rate-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;padding:17px 0;border-top:1px solid var(--line);align-items:start}
 .rate-row:last-child{border-bottom:1px solid var(--line)}
-.rate-row h4{margin:0;font-size:1.05rem;font-weight:500;line-height:1.45}
+.rate-row .rate-name{margin:0;font-size:1.05rem;font-weight:500;line-height:1.45;letter-spacing:normal;text-transform:none}
 .rate-row p{font-size:.875rem;line-height:1.5;margin:4px 0 0;color:var(--muted)}
 .rate-row .rate{color:inherit;font-size:1.45rem;font-weight:600;letter-spacing:-.035em;text-align:right;white-space:nowrap;line-height:1.2;margin:0}
 .rate-row .rate small{display:block;font-size:.78rem;font-weight:400;letter-spacing:0;color:var(--muted);margin-top:3px}
@@ -272,7 +274,7 @@ a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
  .hero-infos{flex-direction:column;margin-top:14px;font-size:.9375rem}
 
  /* Sommaire de page : rangée défilante, collée sous l'en-tête */
- .jump{position:sticky;top:var(--hh,61px);z-index:30;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding-block:10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .jump{position:sticky;top:var(--hh,61px);z-index:30;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding-block:10px;scrollbar-width:none}
  .jump::-webkit-scrollbar{display:none}
  .jump a{flex:none;min-height:38px;padding:0 14px;font-size:.875rem;font-weight:500;text-decoration:none;border:1px solid var(--ink);background:var(--paper)}
  .jump a.on{background:var(--ink);color:var(--paper)}
@@ -280,7 +282,7 @@ a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
  /* Sections : photos en carrousel au doigt, texte resserré */
  .feature{grid-template-columns:1fr;gap:18px;padding-block:32px}
  .feature.reverse .f-media{order:0}
- .f-media{position:static;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1 * var(--pad));padding-inline:var(--pad);scroll-padding-inline:var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .f-media{position:static;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1 * var(--pad));padding-inline:var(--pad);scroll-padding-inline:var(--pad);scrollbar-width:none}
  .f-media::-webkit-scrollbar{display:none}
  .f-media .duo{display:contents}
  .f-media img{flex:0 0 84%;width:84%;aspect-ratio:4/3;scroll-snap-align:start}
@@ -290,7 +292,7 @@ a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
  .f-text h3{margin:24px 0 8px;font-size:.875rem}
  .rates{margin-top:14px}
  .rate-row{padding:13px 0;gap:14px}
- .rate-row h4{font-size:1rem}
+ .rate-row .rate-name{font-size:1rem}
  .rate-row p{font-size:.8125rem}
  .rate-row .rate{font-size:1.2rem}
  .rate-row .rate small{font-size:.75rem}
